@@ -1,0 +1,30 @@
+# Core Libraries
+torch==2.5.1
+torchaudio==2.5.1
+transformers==4.41.0 
+datasets==2.19.0
+
+# Audio Processing
+librosa==0.11.0
+soundfile==0.12.1
+pydub==0.25.1
+
+# Data Handling
+numpy==1.26.4
+pandas==2.2.2
+
+# Utilities
+tqdm==4.66.2
+psutil==5.9.8
+packaging==24.0
+
+# System Compatibility
+accelerate==0.30.1
+safetensors==0.4.3
+
+# Dependencies
+scipy==1.13.0
+resampy==0.4.2
+audioread==3.0.1
+
+gradio==5.42.0
